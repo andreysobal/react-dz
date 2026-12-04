@@ -1,0 +1,21 @@
+.text-input {
+  width: 384px;
+  height: 64px;
+  box-sizing: border-box;
+  border: 1px solid #323B54;
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 16px;
+  letter-spacing: 0%;
+
+
+  background-color: rgba(0,0,0,0.1);
+  background-image: url('src/assets/search-icon.svg');
+  background-position: 10px 50%; 
+  background-repeat: no-repeat;
+  padding: 12px 20px 12px 40px;
+}
+input::placeholder {
+  color: #475069;
+  opacity: 1;
+}
