@@ -6,7 +6,7 @@ import TextInput from '../TextInput/TextInput';
 const buttonText = 'Искать';
 const placeholder = 'Введите название';
 
-export function SearchForm() {
+function SearchForm() {
 	const [searchString, setSearchString] = useState('');
 
 	const submitHandler: ReactEventHandler<HTMLFormElement> = (event) => {
@@ -35,3 +35,5 @@ export function SearchForm() {
 		</form>
 	);
 }
+
+export default SearchForm;

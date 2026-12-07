@@ -1,0 +1,26 @@
+.navigation-menu {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 16px;
+}
+.navigation-menu__item {
+  height: 48px;
+  padding: 0 16px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  letter-spacing: 2%;
+  color: #A8AEBF;
+}
+.navigation-menu__item.active {
+  color: white;
+}
