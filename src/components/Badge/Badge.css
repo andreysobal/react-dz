@@ -1,0 +1,26 @@
+.badge {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #7B6EF6;
+  border-radius: 50%;
+
+  font-size: 14px;
+  line-height: 24px;
+  font-weight: 600;
+  color: white;
+}
+
+.badge-small {
+  width: 16px;
+  height: 16px;
+}
+.badge-medium {
+  width: 24px;
+  height: 24px;
+}
+
+.badge-large {
+  width: 32px;
+  height: 32px;
+}

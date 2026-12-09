@@ -2,3 +2,17 @@
 	display: flex;
 	padding: 30px;
 }
+main, header {
+	padding: 0 120px;
+}
+.page-header {
+	margin-bottom: 80px;
+	padding-top: 16px;
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	align-items: center;
+}
+.page-section {
+	margin-bottom: 80px;
+}
