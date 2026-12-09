@@ -7,13 +7,17 @@
   font-size: 14px;
   line-height: 16px;
   letter-spacing: 0%;
+  color: #FFFFFF;
 
 
   background-color: rgba(0,0,0,0.1);
-  background-image: url('src/assets/search-icon.svg');
+  padding: 12px 20px;
+}
+.text-input__icon {
+  padding-left: 40px;
   background-position: 10px 50%; 
   background-repeat: no-repeat;
-  padding: 12px 20px 12px 40px;
+  background-size: 16px 16px;
 }
 input::placeholder {
   color: #475069;
